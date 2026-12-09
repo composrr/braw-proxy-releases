@@ -1,1 +1,1 @@
-{"paused": false, "work_hours": {"days": [0,1,2,3,4], "start": 9, "end": 19}, "crm_threads": 8, "min_version": "1.2.8"}
+{"paused": false, "work_hours": {"days": [0,1,2,3,4], "start": 9, "end": 18}, "crm_threads": 8, "min_version": "1.2.8"}
